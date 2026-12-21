@@ -1,29 +1,28 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T22:37:59.335144Z",
+  "generatedAt": "2026-12-21T01:34:50.534196Z",
   "refreshSeconds": 1200,
   "thresholdsEnabled": false,
   "channels": {
     "moloch": {
       "state": "unknown",
-      "value": null,
-      "observedAt": null,
-      "collectedAt": "2026-12-20T22:37:58.554571Z",
+      "value": 0.289,
+      "observedAt": "2026-12-21T01:00:00Z",
+      "collectedAt": "2026-12-21T01:34:49.705250Z",
       "sourceLabel": "Open-Meteo",
-      "sourceUrl": "https://open-meteo.com/en/docs",
       "metricLabel": "0–1 cm yüzey toprak nemi · m³/m³",
-      "unit": "",
+      "sourceUrl": "https://open-meteo.com/en/docs",
+      "unit": "m³/m³",
       "scope": "İstanbul · 41.0082° N, 28.9784° E",
       "maxAgeSeconds": 7200,
-      "thresholdsEnabled": false,
-      "reason": "Bu çağrıda geçerli bir kaynak kaydı alınamadı. Bir sonraki çevrimde yeniden denenecek.",
-      "errorType": "HTTPError"
+      "reason": "Saatlik meteorolojik model çıktısı; bir sensör ölçümü veya küresel kuraklık endeksi değildir. Alarm eşikleri henüz tanımlanmadı.",
+      "thresholdsEnabled": false
     },
     "cheetah": {
       "state": "unknown",
-      "value": 53335.1,
-      "observedAt": "2026-12-20T20:30:00Z",
-      "collectedAt": "2026-12-20T22:37:59.334540Z",
+      "value": 46891.3,
+      "observedAt": "2026-12-20T23:15:00Z",
+      "collectedAt": "2026-12-21T01:34:50.533783Z",
       "sourceLabel": "Fraunhofer ISE · Energy-Charts",
       "metricLabel": "Elektrik yükü · MW",
       "sourceUrl": "https://api.energy-charts.info/",
@@ -35,28 +34,28 @@
     },
     "cockroach": {
       "state": "unknown",
-      "value": 41.0,
-      "observedAt": "2026-12-20T20:46:48Z",
-      "collectedAt": "2026-12-20T22:37:58.608795Z",
+      "value": 35.0,
+      "observedAt": "2026-12-20T23:45:20Z",
+      "collectedAt": "2026-12-21T01:34:49.884357Z",
       "sourceLabel": "Safecast",
       "metricLabel": "Sensör kaydı · kaynağın kendi birimi",
       "sourceUrl": "https://safecast.org/data/",
       "unit": "CPM",
-      "scope": "Örneklemdeki tek sensör kaydı · 34.48°, 136.16°",
+      "scope": "Örneklemdeki tek sensör kaydı · 37.49°, 139.93°",
       "maxAgeSeconds": 7200,
       "reason": "Son iki saatteki en fazla 100 kaynak kaydından seçilen örnek. Cihazlar karşılaştırılmaz; sağlık veya güvenlik kararı üretilmez. Alarm eşikleri henüz tanımlanmadı.",
       "thresholdsEnabled": false
     },
     "raven": {
       "state": "unknown",
-      "value": 86.47,
-      "observedAt": "2026-12-20T22:37:57Z",
-      "collectedAt": "2026-12-20T22:37:58.673012Z",
+      "value": 154.74,
+      "observedAt": "2026-12-21T01:34:48Z",
+      "collectedAt": "2026-12-21T01:34:49.898359Z",
       "sourceLabel": "Wikimedia · İngilizce Wikipedia",
       "metricLabel": "Son 50 düzenleme örnekleminin temposu · kayıt/dk",
       "sourceUrl": "https://www.mediawiki.org/wiki/API:RecentChanges",
       "unit": "kayıt/dk",
-      "scope": "İngilizce Wikipedia · 50 kayıt / 34 saniyelik örneklem",
+      "scope": "İngilizce Wikipedia · 50 kayıt / 19 saniyelik örneklem",
       "maxAgeSeconds": 7200,
       "reason": "Son düzenlemelerin örneklem temposu. Yanlış bilgi, doğruluk veya cehalet puanı değildir. Alarm eşikleri henüz tanımlanmadı.",
       "thresholdsEnabled": false
@@ -65,7 +64,7 @@
       "state": "unknown",
       "value": null,
       "observedAt": null,
-      "collectedAt": "2026-12-20T22:37:58.642873Z",
+      "collectedAt": "2026-12-21T01:34:49.860154Z",
       "sourceLabel": "GDELT 2.0 Events",
       "sourceUrl": "https://www.gdeltproject.org/",
       "metricLabel": "Çatışma / kitlesel şiddet olarak kodlanan olay kayıtları",
@@ -74,7 +73,7 @@
       "maxAgeSeconds": 7200,
       "thresholdsEnabled": false,
       "reason": "Bu çağrıda geçerli bir kaynak kaydı alınamadı. Bir sonraki çevrimde yeniden denenecek.",
-      "errorType": "HTTPError"
+      "errorType": "ValueError"
     }
   }
 }
